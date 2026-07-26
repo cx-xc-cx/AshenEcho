@@ -1,6 +1,6 @@
 # 灰烬回响 / Ashen Echo
 
-《灰烬回响》是一个基于 Unity 2022.3 LTS 的三关横版像素动作肉鸽作品集 Demo，面向中国玩家，所有游戏内按钮和文本使用简体中文。
+《灰烬回响》是一个基于 Unity 2022.3 LTS 的三关横版像素动作肉鸽作品集 Demo
 
 ![Windows Release](Docs/Images/13-m10-windows-release.png)
 
