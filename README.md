@@ -91,9 +91,6 @@ YooAsset 更新美术、场景、Bundle 和 ScriptableObject 配置，不更新 
 - DOTween 工作流：`Docs/Guide/06_DOTWEEN_WORKFLOW.md`
 - 构建与演示：`Docs/Guide/07_BUILD_AND_DEMO.md`
 - 从甲方美术开始新项目：`Docs/Guide/08_START_A_NEW_GAME_FROM_CLIENT_ART.md`
-- 面试演示笔记：`Docs/Guide/09_INTERVIEW_NOTES.md`
-- 合并技术手册：`Docs/PORTFOLIO_TECHNICAL_GUIDE.md`
-- PDF 技术手册：`Docs/Ashen_Echo_Technical_Guide.pdf`
 
 ## 资源授权说明
 
