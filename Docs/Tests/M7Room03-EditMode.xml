@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="70" result="Passed" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:39Z" duration="2.1672851">
+  <test-suite type="TestSuite" id="1093" name="AshenEcho" fullname="AshenEcho" runstate="Runnable" testcasecount="70" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:39Z" duration="2.167285" total="70" passed="70" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1121" name="AshenEcho.ArtCompatibility.EditorTests.dll" fullname="E:/AshenEcho/Library/ScriptAssemblies/AshenEcho.ArtCompatibility.EditorTests.dll" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.559283" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29760" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <output><![CDATA[GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+      <test-suite type="TestSuite" id="1122" name="AshenEcho" fullname="AshenEcho" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.558761" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1123" name="ArtCompatibility" fullname="AshenEcho.ArtCompatibility" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.556062" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1124" name="Tests" fullname="AshenEcho.ArtCompatibility.Tests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.553010" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1094" name="ArtCompatibilityImportTests" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.549445" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1119" name="BossSheet_HasExpectedStateFrameCounts" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.BossSheet_HasExpectedStateFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.101495" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1114" name="BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Idle&quot;,9)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Idle&quot;,9)" methodname="BossSheet_HasExpectedStateFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1070837784" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.098383" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1115" name="BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Move&quot;,6)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Move&quot;,6)" methodname="BossSheet_HasExpectedStateFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="924818463" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000198" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1116" name="BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Attack&quot;,12)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Attack&quot;,12)" methodname="BossSheet_HasExpectedStateFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="337573730" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000073" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1117" name="BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Hurt&quot;,5)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Hurt&quot;,5)" methodname="BossSheet_HasExpectedStateFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="873666116" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000147" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1118" name="BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Death&quot;,23)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.BossSheet_HasExpectedStateFrameCounts(&quot;Boss_Death&quot;,23)" methodname="BossSheet_HasExpectedStateFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1722867295" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000101" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1112" name="CharacterSheets_HaveExpectedFrameCounts" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.327572" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1096" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Player/Player_Idle.png&quot;,10)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Player/Player_Idle.png&quot;,10)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1395809223" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000544" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1097" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Player/Player_Run.png&quot;,10)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Player/Player_Run.png&quot;,10)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="297035119" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.012683" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1098" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Player/Player_Attack.png&quot;,4)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Player/Player_Attack.png&quot;,4)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="620509425" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.006026" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1099" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Orc/Orc_Idle.png&quot;,6)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Orc/Orc_Idle.png&quot;,6)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="121654362" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000413" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1100" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Orc/Orc_Walk.png&quot;,8)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Orc/Orc_Walk.png&quot;,8)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="273501412" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.010686" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1101" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Orc/Orc_Attack01.png&quot;,6)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Orc/Orc_Attack01.png&quot;,6)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1818689647" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.008355" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1102" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Soldier/Soldier_Idle.png&quot;,6)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Soldier/Soldier_Idle.png&quot;,6)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="605926270" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000421" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1103" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Soldier/Soldier_Walk.png&quot;,8)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Soldier/Soldier_Walk.png&quot;,8)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="731643723" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.010651" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1104" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Soldier/Soldier_Attack01.png&quot;,6)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Soldier/Soldier_Attack01.png&quot;,6)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1514130427" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.008414" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1105" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/BloodMonster/BloodMonster_Idle.png&quot;,6)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/BloodMonster/BloodMonster_Idle.png&quot;,6)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="386744310" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.009962" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1106" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/BloodMonster/BloodMonster_Walk.png&quot;,8)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/BloodMonster/BloodMonster_Walk.png&quot;,8)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1659147948" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.010813" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1107" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/BloodMonster/BloodMonster_Attack01.png&quot;,8)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/BloodMonster/BloodMonster_Attack01.png&quot;,8)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="546611" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.010795" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1108" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Demon/Demon_Idle.png&quot;,6)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Demon/Demon_Idle.png&quot;,6)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="125734533" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.147164" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1109" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Demon/Demon_Walk.png&quot;,8)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Demon/Demon_Walk.png&quot;,8)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="88581669" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.079126" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1110" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Demon/Demon_Attack01.png&quot;,7)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Enemies/Demon/Demon_Attack01.png&quot;,7)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1997485525" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.009593" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1111" name="CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Boss/NightBorne.png&quot;,55)" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CharacterSheets_HaveExpectedFrameCounts(&quot;Assets/AshenEcho/Art/Compatibility/Boss/NightBorne.png&quot;,55)" methodname="CharacterSheets_HaveExpectedFrameCounts" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1446242849" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000121" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-case id="1095" name="CompatibilityTextures_UsePixelSafeSettings" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.CompatibilityTextures_UsePixelSafeSettings" methodname="CompatibilityTextures_UsePixelSafeSettings" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1948862352" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.016104" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1120" name="GeneratedScene_HasInteractiveButtonsAndCollisionReference" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.GeneratedScene_HasInteractiveButtonsAndCollisionReference" methodname="GeneratedScene_HasInteractiveButtonsAndCollisionReference" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1239463005" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.096736" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1113" name="GeneratedSceneAndControllers_Exist" fullname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests.GeneratedSceneAndControllers_Exist" methodname="GeneratedSceneAndControllers_Exist" classname="AshenEcho.ArtCompatibility.Tests.ArtCompatibilityImportTests" runstate="Runnable" seed="1297689385" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:37Z" duration="0.000407" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+    <test-suite type="Assembly" id="1181" name="AshenEcho.Formal.EditModeTests.dll" fullname="E:/AshenEcho/Library/ScriptAssemblies/AshenEcho.Formal.EditModeTests.dll" runstate="Runnable" testcasecount="46" result="Passed" start-time="2026-07-26 11:10:37Z" end-time="2026-07-26 11:10:39Z" duration="1.598369" total="46" passed="46" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29760" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <output><![CDATA[GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+      <test-suite type="TestSuite" id="1182" name="AshenEcho" fullname="AshenEcho" runstate="Runnable" testcasecount="46" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:39Z" duration="1.366896" total="46" passed="46" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1183" name="Tests" fullname="AshenEcho.Tests" runstate="Runnable" testcasecount="46" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:39Z" duration="1.366730" total="46" passed="46" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1184" name="EditMode" fullname="AshenEcho.Tests.EditMode" runstate="Runnable" testcasecount="46" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:39Z" duration="1.363788" total="46" passed="46" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1125" name="ChineseLocalizationEditModeTests" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.330542" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1132" name="ProductionScene_UguiTextIsChinese" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_UguiTextIsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.071636" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1127" name="ProductionScene_UguiTextIsChinese(&quot;Title&quot;,&quot;Title&quot;,&quot;灰烬回响&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_UguiTextIsChinese(&quot;Title&quot;,&quot;Title&quot;,&quot;灰烬回响&quot;)" methodname="ProductionScene_UguiTextIsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="816452847" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.015089" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1128" name="ProductionScene_UguiTextIsChinese(&quot;Title&quot;,&quot;Subtitle&quot;,&quot;横版像素动作 · 轻量肉鸽&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_UguiTextIsChinese(&quot;Title&quot;,&quot;Subtitle&quot;,&quot;横版像素动作 · 轻量肉鸽&quot;)" methodname="ProductionScene_UguiTextIsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="306541325" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.005832" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1129" name="ProductionScene_UguiTextIsChinese(&quot;Loading&quot;,&quot;LoadingLabel&quot;,&quot;正在聚拢余烬……&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_UguiTextIsChinese(&quot;Loading&quot;,&quot;LoadingLabel&quot;,&quot;正在聚拢余烬……&quot;)" methodname="ProductionScene_UguiTextIsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="121787485" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.007758" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1130" name="ProductionScene_UguiTextIsChinese(&quot;Room_01_Entrance&quot;,&quot;HealthLabel&quot;,&quot;生命&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_UguiTextIsChinese(&quot;Room_01_Entrance&quot;,&quot;HealthLabel&quot;,&quot;生命&quot;)" methodname="ProductionScene_UguiTextIsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="283116451" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.024340" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1131" name="ProductionScene_UguiTextIsChinese(&quot;Room_02_Ruins&quot;,&quot;RewardHeader&quot;,&quot;选择一项灰烬赐福   [1] [2] [3]&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_UguiTextIsChinese(&quot;Room_02_Ruins&quot;,&quot;RewardHeader&quot;,&quot;选择一项灰烬赐福   [1] [2] [3]&quot;)" methodname="ProductionScene_UguiTextIsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="856560374" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.014929" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-suite type="ParameterizedMethod" id="1137" name="ProductionScene_WorldTextContainsChinese" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_WorldTextContainsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.252868" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <output><![CDATA[GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+                <test-case id="1133" name="ProductionScene_WorldTextContainsChinese(&quot;Room_01_Entrance&quot;,&quot;Tutorial&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_WorldTextContainsChinese(&quot;Room_01_Entrance&quot;,&quot;Tutorial&quot;)" methodname="ProductionScene_WorldTextContainsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="1260441119" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.010305" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1134" name="ProductionScene_WorldTextContainsChinese(&quot;Room_01_Entrance&quot;,&quot;RoomStatus&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_WorldTextContainsChinese(&quot;Room_01_Entrance&quot;,&quot;RoomStatus&quot;)" methodname="ProductionScene_WorldTextContainsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="1260923766" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.007771" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1135" name="ProductionScene_WorldTextContainsChinese(&quot;Room_02_Ruins&quot;,&quot;RoomHint&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_WorldTextContainsChinese(&quot;Room_02_Ruins&quot;,&quot;RoomHint&quot;)" methodname="ProductionScene_WorldTextContainsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="871550052" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.011857" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1136" name="ProductionScene_WorldTextContainsChinese(&quot;Room_02_Ruins&quot;,&quot;WaveStatus&quot;)" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.ProductionScene_WorldTextContainsChinese(&quot;Room_02_Ruins&quot;,&quot;WaveStatus&quot;)" methodname="ProductionScene_WorldTextContainsChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="402264619" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.010972" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-case id="1126" name="RewardConfig_UsesSimplifiedChinese" fullname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests.RewardConfig_UsesSimplifiedChinese" methodname="RewardConfig_UsesSimplifiedChinese" classname="AshenEcho.Tests.EditMode.ChineseLocalizationEditModeTests" runstate="Runnable" seed="1142156398" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.002683" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1138" name="FormalConfigAndCoreTests" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.288398" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <output><![CDATA[GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+              <test-case id="1140" name="Catalog_HasNoValidationErrors" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.Catalog_HasNoValidationErrors" methodname="Catalog_HasNoValidationErrors" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="1442988784" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.005851" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1139" name="Catalog_LookupUsesStableId" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.Catalog_LookupUsesStableId" methodname="Catalog_LookupUsesStableId" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="331659861" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.001823" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1147" name="CooldownRuntime_BlocksUntilDurationElapses" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.CooldownRuntime_BlocksUntilDurationElapses" methodname="CooldownRuntime_BlocksUntilDurationElapses" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="1306438855" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000358" asserts="0">
+                <properties />
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1145" name="DamageCalculation_IsClampedAndDeterministic" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.DamageCalculation_IsClampedAndDeterministic" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000752" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1141" name="DamageCalculation_IsClampedAndDeterministic(10,1.0f,10)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.DamageCalculation_IsClampedAndDeterministic(10,1.0f,10)" methodname="DamageCalculation_IsClampedAndDeterministic" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="439550106" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000225" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1142" name="DamageCalculation_IsClampedAndDeterministic(10,1.5f,15)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.DamageCalculation_IsClampedAndDeterministic(10,1.5f,15)" methodname="DamageCalculation_IsClampedAndDeterministic" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="1374459448" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000040" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1143" name="DamageCalculation_IsClampedAndDeterministic(-10,2.0f,0)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.DamageCalculation_IsClampedAndDeterministic(-10,2.0f,0)" methodname="DamageCalculation_IsClampedAndDeterministic" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="1690342538" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000023" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1144" name="DamageCalculation_IsClampedAndDeterministic(10,-1.0f,0)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.DamageCalculation_IsClampedAndDeterministic(10,-1.0f,0)" methodname="DamageCalculation_IsClampedAndDeterministic" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="14781344" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000021" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+              <test-case id="1155" name="FormalScenesAndPrototypePrefabsExist" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.FormalScenesAndPrototypePrefabsExist" methodname="FormalScenesAndPrototypePrefabsExist" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="1126480973" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000387" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1146" name="HealthRuntime_ClampsDamageAndRestores" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.HealthRuntime_ClampsDamageAndRestores" methodname="HealthRuntime_ClampsDamageAndRestores" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="823146182" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000252" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1154" name="NightBorne_UsesUserApprovedIntegerThreeScale" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.NightBorne_UsesUserApprovedIntegerThreeScale" methodname="NightBorne_UsesUserApprovedIntegerThreeScale" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="743689310" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.005036" asserts="0">
+                <properties />
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1153" name="RewardSelection_UsesConfiguredWeightBands" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.RewardSelection_UsesConfiguredWeightBands" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.001149" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1148" name="RewardSelection_UsesConfiguredWeightBands(0.0f,0)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.RewardSelection_UsesConfiguredWeightBands(0.0f,0)" methodname="RewardSelection_UsesConfiguredWeightBands" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="2138822188" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000622" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1149" name="RewardSelection_UsesConfiguredWeightBands(0.69f,0)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.RewardSelection_UsesConfiguredWeightBands(0.69f,0)" methodname="RewardSelection_UsesConfiguredWeightBands" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="866523497" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000041" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1150" name="RewardSelection_UsesConfiguredWeightBands(0.7f,1)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.RewardSelection_UsesConfiguredWeightBands(0.7f,1)" methodname="RewardSelection_UsesConfiguredWeightBands" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="362187271" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000024" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1151" name="RewardSelection_UsesConfiguredWeightBands(0.949f,1)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.RewardSelection_UsesConfiguredWeightBands(0.949f,1)" methodname="RewardSelection_UsesConfiguredWeightBands" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="1931569575" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000021" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1152" name="RewardSelection_UsesConfiguredWeightBands(0.95f,2)" fullname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests.RewardSelection_UsesConfiguredWeightBands(0.95f,2)" methodname="RewardSelection_UsesConfiguredWeightBands" classname="AshenEcho.Tests.EditMode.FormalConfigAndCoreTests" runstate="Runnable" seed="1532595869" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000021" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+            </test-suite>
+            <test-suite type="TestFixture" id="1156" name="M5Room02EditModeTests" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:39Z" duration="0.478458" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1167" name="Room02AndRoom01Connection_AreGenerated" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.Room02AndRoom01Connection_AreGenerated" methodname="Room02AndRoom01Connection_AreGenerated" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="162278798" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.024861" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1157" name="RunSession_CompletionAndRewardClaimAreIdempotent" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.RunSession_CompletionAndRewardClaimAreIdempotent" methodname="RunSession_CompletionAndRewardClaimAreIdempotent" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="1596843812" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.000509" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1158" name="SoldierElite_ConfigPrefabAndControllerAreComplete" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierElite_ConfigPrefabAndControllerAreComplete" methodname="SoldierElite_ConfigPrefabAndControllerAreComplete" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="80685064" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:38Z" duration="0.010481" asserts="0">
+                <properties />
+              </test-case>
+              <test-suite type="ParameterizedMethod" id="1166" name="SoldierSheets_HaveExpectedFrameCounts" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierSheets_HaveExpectedFrameCounts" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-07-26 11:10:38Z" end-time="2026-07-26 11:10:39Z" duration="0.440366" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <output><![CDATA[GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+                <test-case id="1159" name="SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Idle.png&quot;,6)" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Idle.png&quot;,6)" methodname="SoldierSheets_HaveExpectedFrameCounts" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="948459224" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.000917" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1160" name="SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Walk.png&quot;,8)" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Walk.png&quot;,8)" methodname="SoldierSheets_HaveExpectedFrameCounts" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="1542932837" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.000407" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1161" name="SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Attack01.png&quot;,6)" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Attack01.png&quot;,6)" methodname="SoldierSheets_HaveExpectedFrameCounts" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="2022091915" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.009372" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1162" name="SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Attack02.png&quot;,6)" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Attack02.png&quot;,6)" methodname="SoldierSheets_HaveExpectedFrameCounts" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="194069713" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.008571" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1163" name="SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Attack03.png&quot;,9)" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Attack03.png&quot;,9)" methodname="SoldierSheets_HaveExpectedFrameCounts" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="759454511" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.012959" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1164" name="SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Hurt.png&quot;,4)" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Hurt.png&quot;,4)" methodname="SoldierSheets_HaveExpectedFrameCounts" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="901613791" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.006181" asserts="0">
+                  <properties />
+                </test-case>
+                <test-case id="1165" name="SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Death.png&quot;,4)" fullname="AshenEcho.Tests.EditMode.M5Room02EditModeTests.SoldierSheets_HaveExpectedFrameCounts(&quot;Soldier_Death.png&quot;,4)" methodname="SoldierSheets_HaveExpectedFrameCounts" classname="AshenEcho.Tests.EditMode.M5Room02EditModeTests" runstate="Runnable" seed="1327292496" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.006090" asserts="0">
+                  <properties />
+                </test-case>
+              </test-suite>
+            </test-suite>
+            <test-suite type="TestFixture" id="1168" name="M6RewardEditModeTests" fullname="AshenEcho.Tests.EditMode.M6RewardEditModeTests" classname="AshenEcho.Tests.EditMode.M6RewardEditModeTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.018771" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1169" name="RewardConfig_ContainsFiveValidRunStats" fullname="AshenEcho.Tests.EditMode.M6RewardEditModeTests.RewardConfig_ContainsFiveValidRunStats" methodname="RewardConfig_ContainsFiveValidRunStats" classname="AshenEcho.Tests.EditMode.M6RewardEditModeTests" runstate="Runnable" seed="1798280372" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.001415" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1170" name="RewardSelection_IsSeededAndHasNoDuplicates" fullname="AshenEcho.Tests.EditMode.M6RewardEditModeTests.RewardSelection_IsSeededAndHasNoDuplicates" methodname="RewardSelection_IsSeededAndHasNoDuplicates" classname="AshenEcho.Tests.EditMode.M6RewardEditModeTests" runstate="Runnable" seed="1785843916" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.001420" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1173" name="Room02_ContainsWoodenThreeChoicePanel" fullname="AshenEcho.Tests.EditMode.M6RewardEditModeTests.Room02_ContainsWoodenThreeChoicePanel" methodname="Room02_ContainsWoodenThreeChoicePanel" classname="AshenEcho.Tests.EditMode.M6RewardEditModeTests" runstate="Runnable" seed="1623795576" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.013633" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1172" name="RunGrowth_CalculationsMatchPlayerConfig" fullname="AshenEcho.Tests.EditMode.M6RewardEditModeTests.RunGrowth_CalculationsMatchPlayerConfig" methodname="RunGrowth_CalculationsMatchPlayerConfig" classname="AshenEcho.Tests.EditMode.M6RewardEditModeTests" runstate="Runnable" seed="358659538" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.000791" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1171" name="RunSession_AppliesAllFiveGrowthTypesAndNewRunClearsThem" fullname="AshenEcho.Tests.EditMode.M6RewardEditModeTests.RunSession_AppliesAllFiveGrowthTypesAndNewRunClearsThem" methodname="RunSession_AppliesAllFiveGrowthTypesAndNewRunClearsThem" classname="AshenEcho.Tests.EditMode.M6RewardEditModeTests" runstate="Runnable" seed="1564622101" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.000503" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1174" name="M7Room03BossEditModeTests" fullname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests" classname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.244405" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <output><![CDATA[GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+              <test-case id="1177" name="ArrowPrefab_UsesProvidedProjectileArt" fullname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests.ArrowPrefab_UsesProvidedProjectileArt" methodname="ArrowPrefab_UsesProvidedProjectileArt" classname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests" runstate="Runnable" seed="883066646" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.002632" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1175" name="BossConfig_ContainsCompleteAssetDrivenCombatValues" fullname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests.BossConfig_ContainsCompleteAssetDrivenCombatValues" methodname="BossConfig_ContainsCompleteAssetDrivenCombatValues" classname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests" runstate="Runnable" seed="1997351278" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.001447" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1180" name="BuildSettings_ContainsThreeFormalRoomsInOrder" fullname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests.BuildSettings_ContainsThreeFormalRoomsInOrder" methodname="BuildSettings_ContainsThreeFormalRoomsInOrder" classname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests" runstate="Runnable" seed="661710773" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.000549" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1176" name="NightBornePrefab_IsIntegerThreeTimesAndCombatReady" fullname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests.NightBornePrefab_IsIntegerThreeTimesAndCombatReady" methodname="NightBornePrefab_IsIntegerThreeTimesAndCombatReady" classname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests" runstate="Runnable" seed="2076995850" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.002389" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1179" name="Room02Exit_RequiresRewardAndTargetsRoom03" fullname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests.Room02Exit_RequiresRewardAndTargetsRoom03" methodname="Room02Exit_RequiresRewardAndTargetsRoom03" classname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests" runstate="Runnable" seed="1666664532" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.013514" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1178" name="Room03_ContainsBossRoomAndChineseVictoryUi" fullname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests.Room03_ContainsBossRoomAndChineseVictoryUi" methodname="Room03_ContainsBossRoomAndChineseVictoryUi" classname="AshenEcho.Tests.EditMode.M7Room03BossEditModeTests" runstate="Runnable" seed="2122528969" result="Passed" start-time="2026-07-26 11:10:39Z" end-time="2026-07-26 11:10:39Z" duration="0.018420" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

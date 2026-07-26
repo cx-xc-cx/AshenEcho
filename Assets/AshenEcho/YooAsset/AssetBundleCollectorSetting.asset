@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 185f6993d5150494d98da50e26cb1c25, type: 3}
+  m_Name: AssetBundleCollectorSetting
+  m_EditorClassIdentifier: 
+  ShowPackageView: 0
+  ShowEditorAlias: 0
+  UniqueBundleName: 1
+  Packages:
+  - PackageName: AshenEchoMain
+    PackageDesc: Ashen Echo hot-update assets and ScriptableObject configs
+    EnableAddressable: 1
+    SupportExtensionless: 1
+    LocationToLower: 0
+    IncludeAssetGUID: 1
+    AutoCollectShaders: 1
+    IgnoreRuleName: NormalIgnoreRule
+    Groups:
+    - GroupName: Common
+      GroupDesc: Common shared dependency boundary
+      AssetTags: Common
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Animations
+        CollectorGUID: 97cab95f1e7428e4d8094e54ecab02a8
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+      - CollectPath: Assets/AshenEcho/Scenes/Title.unity
+        CollectorGUID: 5e531777c739f714bb3cbd59fcb3aaf2
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackSeparately
+        FilterRuleName: CollectScene
+        AssetTags: 
+        UserData: 
+      - CollectPath: Assets/AshenEcho/Scenes/Loading.unity
+        CollectorGUID: 650a828433bb9e242a030a18f61944ec
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackSeparately
+        FilterRuleName: CollectScene
+        AssetTags: 
+        UserData: 
+    - GroupName: UI
+      GroupDesc: UI shared dependency boundary
+      AssetTags: UI
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Art/UI
+        CollectorGUID: 5397d147be0a23742b2dcfef90f5ea17
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+    - GroupName: Player
+      GroupDesc: Player shared dependency boundary
+      AssetTags: Player
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Art/Characters/Player
+        CollectorGUID: 43cfd50f3536f1240b32b2224d4045d7
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+      - CollectPath: Assets/AshenEcho/Prefabs/Characters
+        CollectorGUID: 90513596434f7bd48b736bafc3e4cd61
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+    - GroupName: Enemies
+      GroupDesc: Enemies shared dependency boundary
+      AssetTags: Enemies
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Art/Characters/Enemies
+        CollectorGUID: f446cf28374f06145adad10cd8410a48
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+      - CollectPath: Assets/AshenEcho/Art/Characters/Bosses
+        CollectorGUID: 312f577ecdc9808448264fce8822eb77
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+      - CollectPath: Assets/AshenEcho/Prefabs/Enemies
+        CollectorGUID: 6c4bb5dc9d2137144821721f1b8c4e75
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+      - CollectPath: Assets/AshenEcho/Prefabs/Bosses
+        CollectorGUID: e7aff21ccd885404d910426756df87ff
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+      - CollectPath: Assets/AshenEcho/Prefabs/Projectiles
+        CollectorGUID: 5a3c275b48cd29146ac53e5d0f44e0ac
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+    - GroupName: Environment
+      GroupDesc: Environment shared dependency boundary
+      AssetTags: Environment
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Art/Environment
+        CollectorGUID: deb783d4974f59744b6be71e29afe91b
+        CollectorType: 0
+        AddressRuleName: AddressByFolderAndFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+    - GroupName: Config
+      GroupDesc: Config shared dependency boundary
+      AssetTags: Config
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Configs
+        CollectorGUID: 9c0d12f07481c034fb14adb44214e2ce
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+    - GroupName: Room01
+      GroupDesc: Room01 shared dependency boundary
+      AssetTags: Room01
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Scenes/Room_01_Entrance.unity
+        CollectorGUID: 681865d32268d6c4f9b3df32a21df8d6
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackSeparately
+        FilterRuleName: CollectScene
+        AssetTags: 
+        UserData: 
+    - GroupName: Room02
+      GroupDesc: Room02 shared dependency boundary
+      AssetTags: Room02
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Scenes/Room_02_Ruins.unity
+        CollectorGUID: 14ef78400e7fece4e84eaf0d3e7ef029
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackSeparately
+        FilterRuleName: CollectScene
+        AssetTags: 
+        UserData: 
+    - GroupName: Room03
+      GroupDesc: Room03 shared dependency boundary
+      AssetTags: Room03
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/AshenEcho/Scenes/Room_03_MoonAltar.unity
+        CollectorGUID: cfad7d9f6a50ddb4bb8f9ffc3bcd068d
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackSeparately
+        FilterRuleName: CollectScene
+        AssetTags: 
+        UserData: 

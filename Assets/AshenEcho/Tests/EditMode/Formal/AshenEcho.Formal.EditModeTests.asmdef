@@ -1,0 +1,27 @@
+{
+  "name": "AshenEcho.Formal.EditModeTests",
+  "rootNamespace": "AshenEcho.Tests.EditMode",
+  "references": [
+    "AshenEcho.Core",
+    "AshenEcho.Config",
+    "AshenEcho.Infrastructure",
+    "AshenEcho.Gameplay",
+    "AshenEcho.UI",
+    "AshenEcho.Editor",
+    "DOTween",
+    "YooAsset",
+    "YooAsset.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "DOTween.dll"
+  ],
+  "autoReferenced": false,
+  "noEngineReferences": false
+}

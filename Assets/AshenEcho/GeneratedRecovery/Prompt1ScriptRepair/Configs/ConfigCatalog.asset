@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: ConfigCatalog
+  m_EditorClassIdentifier: AshenEcho.Config:AshenEcho.Config:ConfigCatalog
+  entries:
+  - {fileID: 11400000, guid: 81b7b62f0d46ed34fb43b3002368990c, type: 2}
+  - {fileID: 11400000, guid: fc312a1d1ac4041409502d61d391afbf, type: 2}
+  - {fileID: 11400000, guid: 7f9372df968ce1d4b869b97b72a7b628, type: 2}
+  - {fileID: 11400000, guid: 8a2bfbce6d7579b43afcca1b43baf97b, type: 2}
+  - {fileID: 11400000, guid: c96f778f467f0e7498f4f5522315b5fd, type: 2}
+  - {fileID: 11400000, guid: 85ea5f4a8a4fd534eb8c96b8c7ffaf29, type: 2}
+  - {fileID: 11400000, guid: ebadcb45f5c53bd459ce6ea0456a63e1, type: 2}
+  - {fileID: 11400000, guid: 87da2b941fdf0754caa27e0023655f59, type: 2}

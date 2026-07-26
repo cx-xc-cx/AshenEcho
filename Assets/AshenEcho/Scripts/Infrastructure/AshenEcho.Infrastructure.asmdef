@@ -1,0 +1,11 @@
+{
+  "name": "AshenEcho.Infrastructure",
+  "rootNamespace": "AshenEcho.Infrastructure",
+  "references": [
+    "AshenEcho.Core",
+    "AshenEcho.Config",
+    "YooAsset"
+  ],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

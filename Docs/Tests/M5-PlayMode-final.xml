@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-07-26 09:49:48Z" end-time="2026-07-26 09:49:53Z" duration="5.5166361">
+  <test-suite type="TestSuite" id="1000" name="AshenEcho" fullname="AshenEcho" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-07-26 09:49:48Z" end-time="2026-07-26 09:49:53Z" duration="5.516636" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1006" name="AshenEcho.Formal.PlayModeTests.dll" fullname="E:/AshenEcho/Library/ScriptAssemblies/AshenEcho.Formal.PlayModeTests.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-07-26 09:49:48Z" end-time="2026-07-26 09:49:53Z" duration="5.513367" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="29592" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1007" name="AshenEcho" fullname="AshenEcho" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-07-26 09:49:48Z" end-time="2026-07-26 09:49:53Z" duration="5.513123" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1008" name="Tests" fullname="AshenEcho.Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-07-26 09:49:48Z" end-time="2026-07-26 09:49:53Z" duration="5.512933" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1009" name="PlayMode" fullname="AshenEcho.Tests.PlayMode" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-07-26 09:49:48Z" end-time="2026-07-26 09:49:53Z" duration="5.512823" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="FirstRoomPlayModeTests" fullname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests" classname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-07-26 09:49:48Z" end-time="2026-07-26 09:49:49Z" duration="1.474198" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1003" name="PlayerActionsEnemyAndExit_WorkInTheRunningRoom" fullname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests.PlayerActionsEnemyAndExit_WorkInTheRunningRoom" methodname="PlayerActionsEnemyAndExit_WorkInTheRunningRoom" classname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests" runstate="Runnable" seed="133301879" result="Passed" start-time="2026-07-26 09:49:48Z" end-time="2026-07-26 09:49:49Z" duration="1.305992" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="TitleLoadingAndRoom_FormAPlayableFlow" fullname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests.TitleLoadingAndRoom_FormAPlayableFlow" methodname="TitleLoadingAndRoom_FormAPlayableFlow" classname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests" runstate="Runnable" seed="1559596077" result="Passed" start-time="2026-07-26 09:49:49Z" end-time="2026-07-26 09:49:49Z" duration="0.161640" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1004" name="Room02PlayModeTests" fullname="AshenEcho.Tests.PlayMode.Room02PlayModeTests" classname="AshenEcho.Tests.PlayMode.Room02PlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-07-26 09:49:49Z" end-time="2026-07-26 09:49:53Z" duration="4.037495" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1005" name="Room02_RunsTwoWavesAndPreventsRepeatRewardClaim" fullname="AshenEcho.Tests.PlayMode.Room02PlayModeTests.Room02_RunsTwoWavesAndPreventsRepeatRewardClaim" methodname="Room02_RunsTwoWavesAndPreventsRepeatRewardClaim" classname="AshenEcho.Tests.PlayMode.Room02PlayModeTests" runstate="Runnable" seed="405206623" result="Passed" start-time="2026-07-26 09:49:49Z" end-time="2026-07-26 09:49:53Z" duration="4.034744" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

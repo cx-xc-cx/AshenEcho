@@ -1,0 +1,37 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Local build and generated resource output
+[Bb]uilds/
+[Bb]undles/
+[Hh]otUpdateServer/
+[Yy]oo/
+tmp/
+
+# IDE and Unity solution artifacts
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.orig
+*.bak
+
+# Keep the project source, Docs, Packages, ProjectSettings and Assets tracked.

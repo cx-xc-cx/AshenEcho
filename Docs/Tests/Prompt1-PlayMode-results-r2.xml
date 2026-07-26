@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Failed(Child)" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:37Z" duration="0.3842877">
+  <test-suite type="TestSuite" id="1000" name="AshenEcho" fullname="AshenEcho" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:37Z" duration="0.384288" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1004" name="AshenEcho.Formal.PlayModeTests.dll" fullname="E:/AshenEcho/Library/ScriptAssemblies/AshenEcho.Formal.PlayModeTests.dll" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:37Z" duration="0.381234" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="17060" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1005" name="AshenEcho" fullname="AshenEcho" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:37Z" duration="0.380945" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1006" name="Tests" fullname="AshenEcho.Tests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:37Z" duration="0.380854" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1007" name="PlayMode" fullname="AshenEcho.Tests.PlayMode" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:37Z" duration="0.380530" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1001" name="FirstRoomPlayModeTests" fullname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests" classname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:37Z" duration="0.379867" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1003" name="PlayerActionsEnemyAndExit_WorkInTheRunningRoom" fullname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests.PlayerActionsEnemyAndExit_WorkInTheRunningRoom" methodname="PlayerActionsEnemyAndExit_WorkInTheRunningRoom" classname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests" runstate="Runnable" seed="311551216" result="Failed" label="Error" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:36Z" duration="0.192705" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+                <failure>
+                  <message><![CDATA[System.NullReferenceException : Object reference not set to an instance of an object]]></message>
+                  <stack-trace><![CDATA[  at UnityEngine.InputSystem.LowLevel.InputStateBuffers+DoubleBuffers.GetFrontBuffer (System.Int32 deviceIndex) [0x00000] in .\Library\PackageCache\com.unity.inputsystem@1.6.1\InputSystem\State\InputStateBuffers.cs:78 
+  at UnityEngine.InputSystem.LowLevel.InputStateBuffers.GetFrontBufferForDevice (System.Int32 deviceIndex) [0x00000] in .\Library\PackageCache\com.unity.inputsystem@1.6.1\InputSystem\State\InputStateBuffers.cs:132 
+  at UnityEngine.InputSystem.InputControl.get_currentStatePtr () [0x00000] in .\Library\PackageCache\com.unity.inputsystem@1.6.1\InputSystem\Controls\InputControl.cs:801 
+  at UnityEngine.InputSystem.LowLevel.DeltaStateEvent.From (UnityEngine.InputSystem.InputControl control, UnityEngine.InputSystem.LowLevel.InputEventPtr& eventPtr, Unity.Collections.Allocator allocator) [0x00078] in .\Library\PackageCache\com.unity.inputsystem@1.6.1\InputSystem\Events\DeltaStateEvent.cs:90 
+  at UnityEngine.InputSystem.InputTestFixture.Set[TValue] (UnityEngine.InputSystem.InputControl`1[TValue] control, TValue state, System.Double time, System.Double timeOffset, System.Boolean queueEventOnly) [0x000a5] in .\Library\PackageCache\com.unity.inputsystem@1.6.1\Tests\TestFixture\InputTestFixture.cs:558 
+  at UnityEngine.InputSystem.InputTestFixture.Press (UnityEngine.InputSystem.Controls.ButtonControl button, System.Double time, System.Double timeOffset, System.Boolean queueEventOnly) [0x00000] in .\Library\PackageCache\com.unity.inputsystem@1.6.1\Tests\TestFixture\InputTestFixture.cs:442 
+  at AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests+<PlayerActionsEnemyAndExit_WorkInTheRunningRoom>d__4.MoveNext () [0x00131] in E:\AshenEcho\Assets\AshenEcho\Tests\PlayMode\FirstRoomPlayModeTests.cs:72 
+  at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46 ]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1002" name="TitleLoadingAndRoom_FormAPlayableFlow" fullname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests.TitleLoadingAndRoom_FormAPlayableFlow" methodname="TitleLoadingAndRoom_FormAPlayableFlow" classname="AshenEcho.Tests.PlayMode.FirstRoomPlayModeTests" runstate="Runnable" seed="734699002" result="Passed" start-time="2026-07-26 09:21:36Z" end-time="2026-07-26 09:21:37Z" duration="0.181175" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

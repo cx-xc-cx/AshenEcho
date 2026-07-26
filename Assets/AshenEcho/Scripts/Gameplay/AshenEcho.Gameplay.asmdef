@@ -1,0 +1,13 @@
+{
+  "name": "AshenEcho.Gameplay",
+  "rootNamespace": "AshenEcho.Gameplay",
+  "references": [
+    "AshenEcho.Core",
+    "AshenEcho.Config",
+    "AshenEcho.Infrastructure",
+    "DOTween",
+    "Unity.InputSystem"
+  ],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

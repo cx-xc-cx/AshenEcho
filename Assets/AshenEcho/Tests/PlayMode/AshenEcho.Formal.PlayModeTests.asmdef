@@ -1,0 +1,27 @@
+{
+  "name": "AshenEcho.Formal.PlayModeTests",
+  "rootNamespace": "AshenEcho.Tests.PlayMode",
+  "references": [
+    "AshenEcho.Core",
+    "AshenEcho.Config",
+    "AshenEcho.Gameplay",
+    "AshenEcho.UI",
+    "AshenEcho.Infrastructure",
+    "DOTween",
+    "YooAsset",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "DOTween.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "noEngineReferences": false
+}

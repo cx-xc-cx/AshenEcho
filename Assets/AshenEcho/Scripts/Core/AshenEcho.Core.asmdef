@@ -1,0 +1,7 @@
+{
+  "name": "AshenEcho.Core",
+  "rootNamespace": "AshenEcho.Core",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}
